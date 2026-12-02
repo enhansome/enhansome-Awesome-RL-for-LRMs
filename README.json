@@ -19,7 +19,7 @@
             "open_issues": 17,
             "owner": "PRIME-RL",
             "repo": "TTRL",
-            "stars": 1135,
+            "stars": 1136,
             "topics": [
               "llm",
               "reasoning",
@@ -44,7 +44,7 @@
             "open_issues": 16,
             "owner": "FrontisAI",
             "repo": "OpenRSI",
-            "stars": 933,
+            "stars": 934,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:34.263Z"
@@ -62,10 +62,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-18T03:52:24Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "TsinghuaC3I",
             "repo": "Awesome-Memory-for-Agents",
-            "stars": 675,
+            "stars": 676,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:34.263Z"
@@ -191,7 +191,7 @@
                 "open_issues": 33,
                 "owner": "zai-org",
                 "repo": "GLM-4.5",
-                "stars": 4429,
+                "stars": 4430,
                 "topics": [
                   "agent",
                   "glm",
@@ -215,10 +215,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-29T16:42:13Z",
-                "open_issues": 177,
+                "open_issues": 173,
                 "owner": "openai",
                 "repo": "gpt-oss",
-                "stars": 20576,
+                "stars": 20584,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:34.263Z"
@@ -239,7 +239,7 @@
                 "open_issues": 319,
                 "owner": "OpenGVLab",
                 "repo": "InternVL",
-                "stars": 10173,
+                "stars": 10177,
                 "topics": [
                   "gpt",
                   "gpt-4o",
@@ -400,7 +400,7 @@
                 "open_issues": 33,
                 "owner": "MiniMax-AI",
                 "repo": "MiniMax-M1",
-                "stars": 3184,
+                "stars": 3183,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -422,11 +422,11 @@
                 "id": 973111956,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-29T02:34:19Z",
+                "last_commit": "2026-12-01T12:19:35Z",
                 "open_issues": 83,
                 "owner": "XiaomiMiMo",
                 "repo": "MiMo",
-                "stars": 2415,
+                "stars": 2416,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:34.263Z"
@@ -444,10 +444,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-01-09T03:05:47Z",
-                "open_issues": 75,
+                "open_issues": 73,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27789,
+                "stars": 27795,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:34.263Z"
@@ -464,11 +464,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T11:44:06Z",
-                "open_issues": 2238,
+                "last_commit": "2026-12-02T18:15:11Z",
+                "open_issues": 2288,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18599,
+                "stars": 18609,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -568,7 +568,7 @@
                 "open_issues": 319,
                 "owner": "OpenGVLab",
                 "repo": "InternVL",
-                "stars": 10173,
+                "stars": 10177,
                 "topics": [
                   "gpt",
                   "gpt-4o",
@@ -623,7 +623,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92058,
+                "stars": 92054,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:34.263Z"
@@ -644,7 +644,7 @@
                 "open_issues": 16,
                 "owner": "QwenLM",
                 "repo": "QwQ",
-                "stars": 524,
+                "stars": 523,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:34.263Z"
@@ -1061,7 +1061,7 @@
                     "open_issues": 2,
                     "owner": "mukhal",
                     "repo": "ThinkPRM",
-                    "stars": 94,
+                    "stars": 95,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -1145,7 +1145,7 @@
                     "open_issues": 1039,
                     "owner": "lm-sys",
                     "repo": "FastChat",
-                    "stars": 39550,
+                    "stars": 39551,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -1435,7 +1435,7 @@
                     "open_issues": 71,
                     "owner": "langfengQ",
                     "repo": "verl-agent",
-                    "stars": 2462,
+                    "stars": 2465,
                     "topics": [
                       "agent-framework",
                       "deepseek-r1",
@@ -1673,7 +1673,7 @@
                     "open_issues": 10,
                     "owner": "PRIME-RL",
                     "repo": "PRIME",
-                    "stars": 1870,
+                    "stars": 1872,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -1744,7 +1744,7 @@
                     "open_issues": 7,
                     "owner": "openai",
                     "repo": "prm800k",
-                    "stars": 2152,
+                    "stars": 2153,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -1835,7 +1835,7 @@
                     "open_issues": 9,
                     "owner": "Chengsong-Huang",
                     "repo": "R-Zero",
-                    "stars": 871,
+                    "stars": 873,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -1903,7 +1903,7 @@
                     "open_issues": 3,
                     "owner": "LeapLabTHU",
                     "repo": "Absolute-Zero-Reasoner",
-                    "stars": 1939,
+                    "stars": 1940,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -2056,7 +2056,7 @@
                     "open_issues": 0,
                     "owner": "alexippoliti",
                     "repo": "rent-rl",
-                    "stars": 42,
+                    "stars": 43,
                     "topics": [
                       "entropy",
                       "grpo",
@@ -2125,7 +2125,7 @@
                     "open_issues": 17,
                     "owner": "PRIME-RL",
                     "repo": "TTRL",
-                    "stars": 1135,
+                    "stars": 1136,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -2283,7 +2283,7 @@
                     "open_issues": 45,
                     "owner": "deepseek-ai",
                     "repo": "DeepSeek-R1",
-                    "stars": 92058,
+                    "stars": 92054,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -2301,10 +2301,10 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2025-01-11T17:30:43Z",
-                    "open_issues": 48,
+                    "open_issues": 50,
                     "owner": "QwenLM",
                     "repo": "Qwen2.5-Math",
-                    "stars": 1085,
+                    "stars": 1086,
                     "topics": [
                       "large-language-models",
                       "mathematics",
@@ -2412,7 +2412,7 @@
                     "open_issues": 10,
                     "owner": "PRIME-RL",
                     "repo": "PRIME",
-                    "stars": 1870,
+                    "stars": 1872,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -2511,7 +2511,7 @@
                     "open_issues": 33,
                     "owner": "MiniMax-AI",
                     "repo": "MiniMax-M1",
-                    "stars": 3184,
+                    "stars": 3183,
                     "topics": [
                       "large-language-models",
                       "llm",
@@ -2651,7 +2651,7 @@
                     "open_issues": 9,
                     "owner": "sail-sg",
                     "repo": "understand-r1-zero",
-                    "stars": 1289,
+                    "stars": 1290,
                     "topics": [
                       "llm",
                       "r1-zero",
@@ -2674,10 +2674,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-04-15T07:55:37Z",
-                    "open_issues": 44,
+                    "open_issues": 45,
                     "owner": "deepseek-ai",
                     "repo": "DeepSeek-Math",
-                    "stars": 3518,
+                    "stars": 3521,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -2721,10 +2721,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T01:39:15Z",
-                    "open_issues": 457,
+                    "open_issues": 460,
                     "owner": "OpenRLHF",
                     "repo": "OpenRLHF",
-                    "stars": 10192,
+                    "stars": 10195,
                     "topics": [
                       "large-language-models",
                       "proximal-policy-optimization",
@@ -3617,7 +3617,7 @@
                     "open_issues": 10,
                     "owner": "PRIME-RL",
                     "repo": "PRIME",
-                    "stars": 1870,
+                    "stars": 1872,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -3733,7 +3733,7 @@
                     "open_issues": 10,
                     "owner": "PRIME-RL",
                     "repo": "PRIME",
-                    "stars": 1870,
+                    "stars": 1872,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -3754,11 +3754,11 @@
                     "id": 922406522,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-25T23:36:40Z",
-                    "open_issues": 213,
+                    "last_commit": "2026-12-01T23:56:40Z",
+                    "open_issues": 215,
                     "owner": "rllm-org",
                     "repo": "rllm",
-                    "stars": 5936,
+                    "stars": 5935,
                     "topics": [
                       "agent-framework",
                       "agentic-workflow",
@@ -3918,7 +3918,7 @@
                     "open_issues": 10,
                     "owner": "SWE-Gym",
                     "repo": "SWE-Gym",
-                    "stars": 773,
+                    "stars": 774,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -4097,7 +4097,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-30T11:53:44Z",
-                    "open_issues": 132,
+                    "open_issues": 137,
                     "owner": "NVIDIA-NeMo",
                     "repo": "Skills",
                     "stars": 1071,
@@ -4184,7 +4184,7 @@
                     "open_issues": 10,
                     "owner": "PRIME-RL",
                     "repo": "PRIME",
-                    "stars": 1870,
+                    "stars": 1872,
                     "topics": [
                       "llm",
                       "reasoning",
@@ -4272,7 +4272,7 @@
                     "open_issues": 1,
                     "owner": "huggingface",
                     "repo": "open-r1",
-                    "stars": 26494,
+                    "stars": 26498,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -4342,7 +4342,7 @@
                     "open_issues": 40,
                     "owner": "PeterGriffinJin",
                     "repo": "Search-R1",
-                    "stars": 5607,
+                    "stars": 5610,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -4520,7 +4520,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-30T08:23:49Z",
-                    "open_issues": 44,
+                    "open_issues": 47,
                     "owner": "open-thought",
                     "repo": "reasoning-gym",
                     "stars": 1558,
@@ -4590,7 +4590,7 @@
                     "open_issues": 14,
                     "owner": "Unakar",
                     "repo": "Logic-RL",
-                    "stars": 2452,
+                    "stars": 2451,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -4618,7 +4618,7 @@
                     "open_issues": 0,
                     "owner": "OpenBMB",
                     "repo": "AgentCPM-GUI",
-                    "stars": 1436,
+                    "stars": 1438,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -4780,10 +4780,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-15T19:05:43Z",
-                    "open_issues": 18,
+                    "open_issues": 19,
                     "owner": "StonyBrookNLP",
                     "repo": "appworld",
-                    "stars": 568,
+                    "stars": 569,
                     "topics": [
                       "acl-2024",
                       "ai-agents",
@@ -4923,7 +4923,7 @@
                     "open_issues": 10,
                     "owner": "lmgame-org",
                     "repo": "GamingAgent",
-                    "stars": 1017,
+                    "stars": 1018,
                     "topics": [
                       "computer-use",
                       "gaming",
@@ -5040,7 +5040,7 @@
                     "open_issues": 15,
                     "owner": "allenai",
                     "repo": "ScienceWorld",
-                    "stars": 411,
+                    "stars": 412,
                     "topics": [
                       "language-model",
                       "machine-learning",
@@ -5142,7 +5142,7 @@
                     "open_issues": 3,
                     "owner": "LeapLabTHU",
                     "repo": "Absolute-Zero-Reasoner",
-                    "stars": 1939,
+                    "stars": 1940,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5236,8 +5236,8 @@
                     "id": 991939049,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T01:26:44Z",
-                    "open_issues": 153,
+                    "last_commit": "2026-12-02T03:02:51Z",
+                    "open_issues": 157,
                     "owner": "alibaba",
                     "repo": "ROLL",
                     "stars": 3462,
@@ -5261,11 +5261,11 @@
                     "id": 937952934,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T11:05:21Z",
-                    "open_issues": 212,
+                    "last_commit": "2026-12-02T17:38:39Z",
+                    "open_issues": 214,
                     "owner": "areal-project",
                     "repo": "AReaL",
-                    "stars": 5943,
+                    "stars": 5946,
                     "topics": [
                       "agent",
                       "llm",
@@ -5291,11 +5291,11 @@
                     "id": 881221486,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T08:52:48Z",
-                    "open_issues": 1582,
+                    "last_commit": "2026-12-02T17:34:45Z",
+                    "open_issues": 1593,
                     "owner": "verl-project",
                     "repo": "verl",
-                    "stars": 24421,
+                    "stars": 24436,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5313,10 +5313,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T01:39:15Z",
-                    "open_issues": 457,
+                    "open_issues": 460,
                     "owner": "OpenRLHF",
                     "repo": "OpenRLHF",
-                    "stars": 10192,
+                    "stars": 10195,
                     "topics": [
                       "large-language-models",
                       "proximal-policy-optimization",
@@ -5342,11 +5342,11 @@
                     "id": 250510075,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T11:47:28Z",
-                    "open_issues": 284,
+                    "last_commit": "2026-12-02T17:54:01Z",
+                    "open_issues": 278,
                     "owner": "huggingface",
                     "repo": "trl",
-                    "stars": 19877,
+                    "stars": 19891,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5363,11 +5363,11 @@
                     "id": 949546994,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T11:51:32Z",
-                    "open_issues": 1498,
+                    "last_commit": "2026-12-02T18:10:12Z",
+                    "open_issues": 1504,
                     "owner": "NVIDIA-NeMo",
                     "repo": "RL",
-                    "stars": 2174,
+                    "stars": 2175,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5385,10 +5385,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T08:05:38Z",
-                    "open_issues": 609,
+                    "open_issues": 614,
                     "owner": "THUDM",
                     "repo": "slime",
-                    "stars": 8896,
+                    "stars": 8903,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5405,11 +5405,11 @@
                     "id": 1037741738,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T10:19:26Z",
-                    "open_issues": 411,
+                    "last_commit": "2026-12-02T13:38:07Z",
+                    "open_issues": 413,
                     "owner": "RLinf",
                     "repo": "RLinf",
-                    "stars": 5759,
+                    "stars": 5772,
                     "topics": [
                       "agentic-ai",
                       "embodied-ai",
@@ -5444,7 +5444,7 @@
                     "open_issues": 30,
                     "owner": "Simple-Efficient",
                     "repo": "RL-Factory",
-                    "stars": 1789,
+                    "stars": 1790,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5517,10 +5517,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-26T06:47:45Z",
-                    "open_issues": 191,
+                    "open_issues": 195,
                     "owner": "microsoft",
                     "repo": "agent-lightning",
-                    "stars": 19017,
+                    "stars": 19021,
                     "topics": [
                       "agent",
                       "agentic-ai",
@@ -5547,7 +5547,7 @@
                     "open_issues": 71,
                     "owner": "langfengQ",
                     "repo": "verl-agent",
-                    "stars": 2462,
+                    "stars": 2465,
                     "topics": [
                       "agent-framework",
                       "deepseek-r1",
@@ -5656,11 +5656,11 @@
                     "id": 920603619,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T09:19:16Z",
-                    "open_issues": 226,
+                    "last_commit": "2026-12-02T16:28:32Z",
+                    "open_issues": 218,
                     "owner": "PrimeIntellect-ai",
                     "repo": "verifiers",
-                    "stars": 4817,
+                    "stars": 4821,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5677,11 +5677,11 @@
                     "id": 934553284,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T09:06:54Z",
-                    "open_issues": 304,
+                    "last_commit": "2026-12-02T18:10:30Z",
+                    "open_issues": 321,
                     "owner": "PrimeIntellect-ai",
                     "repo": "prime-rl",
-                    "stars": 2287,
+                    "stars": 2288,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -5834,7 +5834,7 @@
                     "open_issues": 33,
                     "owner": "zai-org",
                     "repo": "GLM-4.5",
-                    "stars": 4429,
+                    "stars": 4430,
                     "topics": [
                       "agent",
                       "glm",
@@ -6014,7 +6014,7 @@
                     "open_issues": 117,
                     "owner": "QwenLM",
                     "repo": "Qwen3-Coder",
-                    "stars": 16875,
+                    "stars": 16877,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -6063,7 +6063,7 @@
                     "open_issues": 103,
                     "owner": "Alibaba-NLP",
                     "repo": "DeepResearch",
-                    "stars": 20199,
+                    "stars": 20202,
                     "topics": [
                       "agent",
                       "alibaba",
@@ -6094,7 +6094,7 @@
                     "open_issues": 103,
                     "owner": "Alibaba-NLP",
                     "repo": "DeepResearch",
-                    "stars": 20199,
+                    "stars": 20202,
                     "topics": [
                       "agent",
                       "alibaba",
@@ -6247,7 +6247,7 @@
                     "open_issues": 40,
                     "owner": "PeterGriffinJin",
                     "repo": "Search-R1",
-                    "stars": 5607,
+                    "stars": 5610,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -6317,7 +6317,7 @@
                     "open_issues": 103,
                     "owner": "Alibaba-NLP",
                     "repo": "DeepResearch",
-                    "stars": 20199,
+                    "stars": 20202,
                     "topics": [
                       "agent",
                       "alibaba",
@@ -6418,7 +6418,7 @@
                     "open_issues": 103,
                     "owner": "Alibaba-NLP",
                     "repo": "DeepResearch",
-                    "stars": 20199,
+                    "stars": 20202,
                     "topics": [
                       "agent",
                       "alibaba",
@@ -6543,7 +6543,7 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.",
+                    "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
                     "homepage": "https://miromind.ai/",
                     "id": 1033873680,
                     "language": "Python",
@@ -6552,7 +6552,7 @@
                     "open_issues": 5,
                     "owner": "MiroMindAI",
                     "repo": "MiroThinker",
-                    "stars": 8462,
+                    "stars": 8465,
                     "topics": [
                       "agent",
                       "agent-framework",
@@ -6591,7 +6591,7 @@
                     "open_issues": 490,
                     "owner": "bytedance",
                     "repo": "UI-TARS-desktop",
-                    "stars": 39593,
+                    "stars": 39595,
                     "topics": [
                       "agent",
                       "agent-tars",
@@ -6672,7 +6672,7 @@
                     "open_issues": 198,
                     "owner": "X-PLUG",
                     "repo": "MobileAgent",
-                    "stars": 9420,
+                    "stars": 9423,
                     "topics": [
                       "agent",
                       "android",
@@ -6727,7 +6727,7 @@
                     "open_issues": 198,
                     "owner": "X-PLUG",
                     "repo": "MobileAgent",
-                    "stars": 9420,
+                    "stars": 9423,
                     "topics": [
                       "agent",
                       "android",
@@ -7227,7 +7227,7 @@
                     "open_issues": 1,
                     "owner": "IPRC-DIP",
                     "repo": "CodeV-R1",
-                    "stars": 61,
+                    "stars": 60,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -7244,11 +7244,11 @@
                     "id": 937952934,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T11:05:21Z",
-                    "open_issues": 212,
+                    "last_commit": "2026-12-02T17:38:39Z",
+                    "open_issues": 214,
                     "owner": "areal-project",
                     "repo": "AReaL",
-                    "stars": 5943,
+                    "stars": 5946,
                     "topics": [
                       "agent",
                       "llm",
@@ -7368,7 +7368,7 @@
                     "open_issues": 1,
                     "owner": "huggingface",
                     "repo": "open-r1",
-                    "stars": 26494,
+                    "stars": 26498,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -8253,7 +8253,7 @@
                     "open_issues": 241,
                     "owner": "QwenLM",
                     "repo": "Qwen-Image",
-                    "stars": 8512,
+                    "stars": 8513,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -8367,7 +8367,7 @@
                     "open_issues": 35,
                     "owner": "yifan123",
                     "repo": "flow_grpo",
-                    "stars": 2603,
+                    "stars": 2606,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -8696,7 +8696,7 @@
                     "id": 1293778632,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-05T20:26:55Z",
+                    "last_commit": "2026-12-01T20:42:42Z",
                     "open_issues": 0,
                     "owner": "haoranlustat",
                     "repo": "NeuroMAS",
@@ -8732,7 +8732,7 @@
                     "open_issues": 15,
                     "owner": "lupantech",
                     "repo": "AgentFlow",
-                    "stars": 2102,
+                    "stars": 2105,
                     "topics": [
                       "agentic-ai",
                       "agentic-systems",
@@ -9144,7 +9144,7 @@
                     "open_issues": 1,
                     "owner": "czi-ai",
                     "repo": "rbio",
-                    "stars": 145,
+                    "stars": 146,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:34.263Z"
@@ -9185,7 +9185,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:55:15.035Z",
+    "last_updated": "2026-12-02T18:17:18.481Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Survey of Reinforcement Learning for Large Reasoning Models",
@@ -9197,7 +9197,7 @@
       "open_issues": 6,
       "owner": "TsinghuaC3I",
       "repo": "Awesome-RL-for-LRMs",
-      "stars": 2503,
+      "stars": 2502,
       "topics": [
         "awesome-list",
         "deepseek-r1",
